@@ -1,0 +1,206 @@
+/* ===================================
+   1. GENERAL STYLES & FONT IMPORT
+=================================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7fc;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Skip link styling */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #004aad;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+  transition: top 0.3s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Headings */
+h1, h2 {
+  color: #004aad;
+  text-align: center;
+}
+
+/* Section layout */
+section {
+  width: 80%;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ===================================
+   2. NAVIGATION STYLES
+=================================== */
+nav {
+  background-color: #004aad;
+  text-align: center;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Since <nav> contains <ul><li><a>, we must style accordingly */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  font-weight: 600;
+}
+
+nav ul li a:hover {
+  background-color: #00327a;
+  border-radius: 5px;
+}
+
+/* ===================================
+   3. HERO SECTION
+=================================== */
+#hero {
+  text-align: center;
+}
+
+/* ===================================
+   4. TABLE (SKILLS SECTION)
+=================================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #aaa;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #004aad;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f0f4ff;
+}
+
+/* ===================================
+   5. FORM & BUTTONS
+=================================== */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 1em;
+}
+
+button,
+.btn {
+  background-color: #004aad;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1em;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #00327a;
+}
+
+/* ===================================
+   6. IMAGE STYLING
+=================================== */
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* ===================================
+   7. BACK TO TOP BUTTON (USING NAV LINK)
+=================================== */
+footer nav ul {
+  padding: 0;
+  margin-top: 10px;
+}
+
+footer nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+/* ===================================
+   8. FOOTER
+=================================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #555;
+  background-color: #e8eefa;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+}
+
+/* ===================================
+   9. OTHER VISUAL ELEMENTS
+=================================== */
+hr {
+  border: 0;
+  height: 2px;
+  background-color: #004aad;
+  margin: 40px 0;
+}
+
+/* Ensure main content is accessible */
+main {
+  scroll-margin-top: 100px;
+}
